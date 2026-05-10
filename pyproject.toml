@@ -1,0 +1,18 @@
+[project]
+name = "mfmpy"
+version = "0.1.0"
+description = "An MFM parser implementation with Python but ported from JavaScript implementation"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "emoji>=2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

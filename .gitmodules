@@ -1,0 +1,3 @@
+[submodule "mfm.js"]
+	path = mfm.js
+	url = https://github.com/misskey-dev/mfm.js
